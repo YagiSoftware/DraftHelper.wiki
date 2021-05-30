@@ -1,12 +1,16 @@
 To edit the template to include line item properties, go to your store admin > Settings > Notifications > Draft Order Invoice.
 Replace the code shown in the template with the code below, then scroll up and click "Save" on the top right corner.
 
-Email subject :
+The edited invoice template will look like this :   
+![invoice template with line item properties](https://fluffypublic.s3.amazonaws.com/drafthelper/invoice_demo.png)
+  
+  
+**Email subject** :
 ```
 Invoice {{name}}
 ```
 
-Email body (HTML) :
+**Email body (HTML)** :
 ```
 {% capture email_title %}Complete your purchase{% endcapture %}
 {% capture email_body %}
