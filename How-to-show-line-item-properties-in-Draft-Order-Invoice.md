@@ -1,4 +1,10 @@
-To edit the template to include line item properties, go to your store admin > Settings > Notifications > Draft Order Invoice.
+To edit the template to include line item properties, go to your **store admin** > **Settings** > **Notifications** > **Draft Order Invoice**.
+  
+![settings](https://fluffypublic.s3.amazonaws.com/drafthelper/template1.png)
+  
+![template settings](https://fluffypublic.s3.amazonaws.com/drafthelper/template2.png)
+
+
 Replace the code shown in the template with the code below, then scroll up and click "Save" on the top right corner.
 
 The edited invoice template will look like this :   
