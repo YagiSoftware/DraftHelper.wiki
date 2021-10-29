@@ -31,4 +31,12 @@ For content type, select "**Date and time**"
 
 ![metafield definition](https://user-images.githubusercontent.com/3954625/139433517-eaa5afca-2b08-4738-b8b4-a3ff0c5dc3c0.png)
 
+Click "Save", and you should see a definition created as shown below : 
 
+![definition output](https://user-images.githubusercontent.com/3954625/139433519-4e35fc1a-1a37-46db-9bac-dc171f7691f3.png)
+
+## 3. Set cutoff time on product
+
+In your Shopify Admin, go to your product detail page (All products > select your product),then scroll to bottom until you see "**Metafields**"
+
+![product metafields](https://user-images.githubusercontent.com/3954625/139433522-6b5e0836-cdeb-4934-9a73-2fc5ef5dde10.png)
