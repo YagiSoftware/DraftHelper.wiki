@@ -22,9 +22,12 @@ Select "**Products**"  , and click **Add definition**.
 In the defintion, fill in details as below (you can copy paste) : 
 
 Name: Cancellation Cutoff Time
+
 Namespace and key: **cancellable.cutoff_time**
+  
 
 For content type, select "**Date and time**"
+
 
 ![metafield definition](https://user-images.githubusercontent.com/3954625/139433517-eaa5afca-2b08-4738-b8b4-a3ff0c5dc3c0.png)
 
