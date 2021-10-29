@@ -1,7 +1,15 @@
 This feature allows you to setup different cut-off time (ie. the time which an order containing that product can no longer be cancelled).
 
-You need to enable the cut off time override in **Cancellable app** > **Fulfillment** page
+First, You need to enable the cut off time override in **Cancellable app** > **Fulfillment** page
 
 ![fulfillment](https://user-images.githubusercontent.com/3954625/139464802-7b675553-65df-4c9e-8252-4e7353599c7b.png)
 
 ![enable cut off time](https://user-images.githubusercontent.com/3954625/139464812-a82b344d-4ae1-47b8-b33a-895ae500e4d5.png)
+
+
+Next, you need to create a **metafield definiton for product**, you will need to use one metafield to set the cut off time for the product.
+
+Go to your store Settings, select **Metafields**.
+![metafields settings](https://user-images.githubusercontent.com/3954625/139433494-8ef2cd85-27a3-4410-9a96-fe66c02f779f.png)
+
+
