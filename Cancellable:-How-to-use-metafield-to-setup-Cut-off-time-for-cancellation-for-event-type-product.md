@@ -40,3 +40,9 @@ Click "Save", and you should see a definition created as shown below :
 In your Shopify Admin, go to your product detail page (All products > select your product),then scroll to bottom until you see "**Metafields**", then click on the "cutoff time" metafield area.
 
 ![product metafields](https://user-images.githubusercontent.com/3954625/139433522-6b5e0836-cdeb-4934-9a73-2fc5ef5dde10.png)
+
+Select the cutoff date / time you want for the product, as in after this time, the order containing this product cannot be cancelled.
+
+![set product cutoff time](https://user-images.githubusercontent.com/3954625/139433525-b8b51786-9cca-4181-b217-163cd82ba0aa.png)
+
+Then click "Save" , and repeat this process to other products that you want to set cutoff time for.
