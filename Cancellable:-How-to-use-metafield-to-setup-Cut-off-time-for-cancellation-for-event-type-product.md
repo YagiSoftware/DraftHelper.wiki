@@ -37,6 +37,6 @@ Click "Save", and you should see a definition created as shown below :
 
 ## 3. Set cutoff time on product
 
-In your Shopify Admin, go to your product detail page (All products > select your product),then scroll to bottom until you see "**Metafields**"
+In your Shopify Admin, go to your product detail page (All products > select your product),then scroll to bottom until you see "**Metafields**", then click on the "cutoff time" metafield area.
 
 ![product metafields](https://user-images.githubusercontent.com/3954625/139433522-6b5e0836-cdeb-4934-9a73-2fc5ef5dde10.png)
