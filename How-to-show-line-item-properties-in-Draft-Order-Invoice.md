@@ -16,7 +16,7 @@ The edited invoice template will look like this :
 Invoice {{name}}
 ```
 
-** The line item snippet ** :
+**The line item snippet** :
 ```
 {% unless line.properties == empty %}
 <ul style="list-style-type: none; padding: 0;">
