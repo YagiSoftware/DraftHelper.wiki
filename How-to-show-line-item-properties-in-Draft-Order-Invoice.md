@@ -16,7 +16,20 @@ The edited invoice template will look like this :
 Invoice {{name}}
 ```
 
-**Email body (HTML)** :
+** The line item snippet ** :
+```
+{% unless line.properties == empty %}
+<ul style="list-style-type: none; padding: 0;">
+  {% for property in line.properties %}
+  <li><span class="order-list__item-variant">{{ property.first }}: {{ property.last }}</span></li>
+  {% endfor %}
+</ul>
+{% endunless %}
+```
+
+
+
+**Full Email body example (HTML)** :
 ```
 {% capture email_title %}Complete your purchase{% endcapture %}
 {% capture email_body %}
