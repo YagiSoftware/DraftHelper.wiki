@@ -27,7 +27,7 @@ Invoice {{name}}
 {% endunless %}
 ```
 
-
+![paste instruction](https://user-images.githubusercontent.com/3954625/284393319-9355efb4-b7ad-4ea5-895c-ab1d707aa050.png)
 
 **Full Email body example (HTML)** :
 ```
