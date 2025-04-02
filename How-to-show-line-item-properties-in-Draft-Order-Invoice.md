@@ -21,7 +21,10 @@ Invoice {{name}}
 {% unless line.properties == empty %}
 <ul style="list-style-type: none; padding: 0;">
   {% for property in line.properties %}
+  {% assign property_first_char = property.first | slice: 0 %}
+  {% if property.last != blank and property_first_char != '_' %}
   <li><span class="order-list__item-variant">{{ property.first }}: {{ property.last }}</span></li>
+  {% endif %}
   {% endfor %}
 </ul>
 {% endunless %}
