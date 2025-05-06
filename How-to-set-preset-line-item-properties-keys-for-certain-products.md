@@ -17,9 +17,9 @@ Next, select "Products" and click "Add definition"
 
 For the input, use these values 
 
-Name = "Preset Line Item Keys"
-Namespace and Key =  "**draftable.preset_keys**" (must be exact match, please copy and paste)
-Description = "Preset Line Item Keys"
+Name = "Preset Line Item Keys"   
+Namespace and Key =  "**draftable.preset_keys**" (must be exact match, please copy and paste)   
+Description = "Preset Line Item Keys"   
 
 For data type, select "Single line text", and select "List of Values", then click "Save"
 
