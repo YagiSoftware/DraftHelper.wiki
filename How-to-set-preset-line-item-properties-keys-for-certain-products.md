@@ -4,7 +4,7 @@ If you would like to add preset line item keys for certain products (eg: "Size",
 
 First, go to your store settings > Metafields and metaobjects
 
-![Go to Store Settings > Custom Data](https://yagisoftware.s3.us-east-2.amazonaws.com/draftable/1.png)
+![Go to Store Settings > Custom Data](https://yagisoftware.s3.us-east-2.amazonaws.com/draftable/1a.png)
 
 
 Next, select "Products" and click "Add definition"
@@ -22,6 +22,8 @@ Namespace and Key =  "**draftable.preset_keys**" (must be exact match, please co
 Description = "Preset Line Item Keys"   
 
 For data type, select "Single line text", and select "List of Values", then click "Save"
+
+![show namespace and key](https://yagisoftware.s3.us-east-2.amazonaws.com/draftable/3a.png)
 
 ![product definition](https://yagisoftware.s3.us-east-2.amazonaws.com/draftable/4.png)
 
