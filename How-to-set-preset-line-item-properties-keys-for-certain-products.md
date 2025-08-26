@@ -2,7 +2,7 @@ If you would like to add preset line item keys for certain products (eg: "Size",
 
 ## 1. Create metafield to hold the preset values for product
 
-First, go to your store settings > Custom Data
+First, go to your store settings > Metafields and metaobjects
 
 ![Go to Store Settings > Custom Data](https://yagisoftware.s3.us-east-2.amazonaws.com/draftable/1.png)
 
